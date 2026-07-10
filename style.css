@@ -1,0 +1,29 @@
+h1{
+    justify-content: center;
+    text-align: center;
+    color: white;
+    
+}
+
+label{
+    color: white;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    
+}
+body{
+    background-color: #302f2f;
+}
+.operacao{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
